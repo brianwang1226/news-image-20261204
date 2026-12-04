@@ -1,6 +1,6 @@
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/competitions/news-image-20261204)
-[![make.fun bounty](https://make.fun/badge-bounty.svg)](https://make.fun/bounty/news-image-20261204)
-[![make.fun $100](https://make.fun/badge-reward-100.svg)](https://make.fun/competitions/news-image-20261204)
+[![make.fun](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/competitions/news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/brianwang1226/news-image-20261204/rank.svg)](https://make.fun/competitions/news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/brianwang1226/news-image-20261204/reward.svg)](https://make.fun/competitions/news-image-20261204)
 
 # Sum up 4 December's world news in one image
 
